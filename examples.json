@@ -1,0 +1,4 @@
+[
+  ["SOLVED", [1, ["Demand is between 10 and 40 units inclusive.", "Demand is at least 15 units and at most 35 units."], [10, 20, 30, 40], 3, 1]],
+  ["CONFLICT", [2, ["Demand is exactly 12 units.", "Demand is exactly 17 units."], [10, 20], 3, 1]]
+]

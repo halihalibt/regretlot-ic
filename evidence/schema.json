@@ -1,0 +1,59 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "decision": {
+      "params": [
+        [
+          "owner",
+          "string"
+        ],
+        [
+          "round_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "quote": {
+      "params": [
+        [
+          "round_id",
+          "int"
+        ],
+        [
+          "reports",
+          [
+            {
+              "$rep": "string"
+            }
+          ]
+        ],
+        [
+          "lots",
+          [
+            {
+              "$rep": "int"
+            }
+          ]
+        ],
+        [
+          "shortage",
+          "int"
+        ],
+        [
+          "surplus",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    }
+  }
+}

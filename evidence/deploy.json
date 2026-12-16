@@ -1,0 +1,58 @@
+{
+  "hash": "0x35688c1b1bba3405f034c42c32253ca716fad68e3372c282a4d9bc6a673316a1",
+  "status": "FINALIZED",
+  "from_address": "0x6bC38E7836672848E818C1aa93f6E2D9fdb9888F",
+  "to_address": "0xA232e118FA356C43CCd9E4199F2EE483e0FB5274",
+  "result_name": "MAJORITY_AGREE",
+  "txExecutionResultName": "FINISHED_WITH_RETURN",
+  "leader_only": false,
+  "appealed": false,
+  "execution_mode": "NORMAL",
+  "fees": {
+    "deposit": "25000000000004235",
+    "userValue": "0",
+    "distribution": {
+      "leaderTimeunitsAllocation": "300",
+      "validatorTimeunitsAllocation": "300",
+      "appealRounds": "0",
+      "executionBudgetPerRound": "25000000000000000",
+      "totalMessageFees": "0",
+      "rotations": [
+        "0"
+      ],
+      "maxPriceGenPerTimeUnit": "2",
+      "storageFeeMaxGasPrice": "300000000",
+      "receiptFeeMaxGasPrice": "300000000"
+    },
+    "locked": {
+      "genPerTimeUnit": "1",
+      "storageUnitPrice": "250000000",
+      "receiptGasPrice": "250000000"
+    },
+    "consumed": {
+      "executionConsumed": "78628000000000",
+      "storageFeeUsed": "0",
+      "messageFeesConsumed": "0",
+      "messageFeesBudgetTotal": "0",
+      "leaderTimeunitsUsed": "1",
+      "validatorTimeunitsUsed": "14",
+      "perRound": [
+        {
+          "round": 0,
+          "consensusRound": "Accepted",
+          "leaderTimeunits": "1",
+          "validatorTimeunits": "14",
+          "maxValidatorTimeunits": "5"
+        }
+      ]
+    }
+  },
+  "votes": {
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+    "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+    "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+    "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+  },
+  "execution_result": "SUCCESS"
+}
